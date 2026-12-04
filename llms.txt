@@ -9,8 +9,6 @@
 > the meal's composition, GI/GL, and possible post-meal feelings, then suggests one
 > adjustment for the next meal. These are AI estimates, not glucose readings. Built by n239 in Taiwan.
 
-聯絡 / Contact: glycowave@n239.xyz
-
 ## 這個 app 回答的問題
 
 CGM 回答「我現在血糖多少」。GlycoWave 回答「我下一餐該怎麼吃」。
