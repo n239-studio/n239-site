@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>天天愛唸 — 隱私權政策</title>
+  <style>
+    :root {
+      --paper: #F7F3EA;
+      --card: #FFFDF8;
+      --ink: #30261D;
+      --muted: #6F6254;
+      --rule: #E5D9C9;
+      --cinnabar: #8C3F30;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1E1B17;
+        --card: #2A261F;
+        --ink: #F3E9D9;
+        --muted: #C2B3A0;
+        --rule: #443A2E;
+        --cinnabar: #FFC2AE;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-family: "Songti TC", "Noto Serif TC", Georgia, serif;
+      font-size: 1.9rem;
+      color: var(--ink);
+    }
+    .updated {
+      margin: 0 0 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 1.15rem;
+      color: var(--cinnabar);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+    }
+    p, li { font-size: 0.98rem; }
+    ul { padding-left: 20px; }
+    a { color: var(--cinnabar); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>隱私權政策</h1>
+    <p class="updated">適用 App：天天愛唸（Mantra）｜最後更新：2026 年 12 月 21 日</p>
+
+    <p>「天天愛唸」（以下簡稱「本 App」）重視你的隱私。我們不要求註冊帳號、不含廣告、不含第三方追蹤工具，也不會將你的個人資料或誦念紀錄上傳至開發者伺服器。</p>
+
+    <h2>一、我們收集哪些資料？</h2>
+    <p>本 App <strong>不收集</strong>任何個人識別資料、使用行為分析或裝置追蹤資訊。所有誦念次數、日期與迴向文字皆僅儲存在你的 iPhone 本機空間中。</p>
+
+    <h2>二、麥克風與語音辨識權限</h2>
+    <p>當你主動開啟「語音自動計數」功能時，本 App 會向你要求以下權限：</p>
+    <ul>
+      <li><strong>麥克風權限</strong>：用於即時聆聽誦念聲音，並於本機調整音量以利辨識。本 App 不會錄製、儲存或分享你的音訊檔案。</li>
+      <li><strong>語音辨識權限</strong>：透過 Apple 內建的 Speech 框架辨識誦念內容，偵測到每遍結尾句時自動加 1。在支援離線辨識的裝置上，語音處理會在你的手機本機完成；若裝置不支援離線自訂語言模型，語音資料可能會依照 Apple 的隱私權政策交由 Apple 語音辨識服務處理。</li>
+    </ul>
+    <p>你可以隨時關閉「語音自動計數」，改用手動「＋1」按鈕計數；也可以在 iPhone「設定」＞「隱私權與安全性」中撤回相關權限。</p>
+
+    <h2>三、資料儲存與刪除</h2>
+    <p>本 App 的誦念紀錄與迴向內容儲存在裝置的 Application Support 目錄內。只要刪除本 App，所有本機資料即會一併清除。</p>
+
+    <h2>四、第三方服務</h2>
+    <p>本 App 未整合任何廣告 SDK、數據分析 SDK 或社群登入服務。</p>
+
+    <h2>五、隱私權政策修訂</h2>
+    <p>若本 App 功能有重大變更，我們將更新本頁內容與修訂日期。</p>
+
+    <h2>六、聯絡方式</h2>
+    <p>如對本隱私權政策有任何疑問，請點擊下方按鈕與我們聯絡：</p>
+    <p><button type="button" id="contact-btn" style="background:var(--cinnabar);color:var(--card);border:none;border-radius:10px;padding:10px 18px;font-size:0.95rem;cursor:pointer;">聯絡開發者</button> <span id="contact-note" style="margin-left:8px;font-size:0.9rem;color:var(--muted);"></span></p>
+
+    <footer>
+      天天愛唸 · n239.xyz
+    </footer>
+  </main>
+  <script>
+    document.getElementById("contact-btn").addEventListener("click", function () {
+      var addr = ["hello", "n239.xyz"].join(String.fromCharCode(64));
+      var mail = "mail" + "to:" + addr;
+      document.getElementById("contact-note").textContent = "已開啟信箱（" + addr + "）";
+      window.location.href = mail;
+    });
+  </script>
+</body>
+</html>

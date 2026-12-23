@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>天天愛唸 — 技術支援</title>
+  <style>
+    :root {
+      --paper: #F7F3EA;
+      --card: #FFFDF8;
+      --ink: #30261D;
+      --muted: #6F6254;
+      --rule: #E5D9C9;
+      --cinnabar: #8C3F30;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1E1B17;
+        --card: #2A261F;
+        --ink: #F3E9D9;
+        --muted: #C2B3A0;
+        --rule: #443A2E;
+        --cinnabar: #FFC2AE;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-family: "Songti TC", "Noto Serif TC", Georgia, serif;
+      font-size: 1.9rem;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.1rem;
+      color: var(--cinnabar);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin: 18px 0 4px;
+      font-size: 1rem;
+    }
+    p { margin: 0 0 10px; font-size: 0.96rem; }
+    a { color: var(--cinnabar); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>天天愛唸 技術支援</h1>
+    <p class="subtitle">簡單安靜的 iPhone 誦經與計數工具，附完整注音排版與迴向紀錄。</p>
+
+    <h2>常見問題</h2>
+
+    <h3>語音自動計數沒有反應或漏算怎麼辦？</h3>
+    <p>請先確認已開啟「麥克風」與「語音辨識」權限（iPhone「設定」＞「天天愛唸」）。語音計數以每遍經文的結尾句觸發；若環境較吵雜、唸誦速度極快或音量極小，可能會偶爾漏算，可隨時使用大圓形「＋1」按鈕或「撤銷上一次」手動修正。</p>
+
+    <h3>誦念紀錄存在哪裡？需要註冊帳號嗎？</h3>
+    <p>不需要註冊帳號。所有誦念次數、日期與迴向文字皆儲存在你的手機本機，不回傳任何伺服器。</p>
+
+    <h3>如何修改過去的迴向內容？</h3>
+    <p>在首頁點擊右上角的「歷史紀錄」，選取該筆紀錄即可編輯日期與迴向文字。</p>
+
+    <h3>如何關閉或重新開啟權限？</h3>
+    <p>前往 iPhone「設定」＞「天天愛唸」，即可調整「麥克風」與「語音辨識」權限。</p>
+
+    <h2>聯絡我們</h2>
+    <p>如果你發現注音勘誤、功能建議或遇到任何問題，請點擊下方按鈕來信聯絡：</p>
+    <p><button type="button" id="contact-btn" style="background:var(--cinnabar);color:var(--card);border:none;border-radius:10px;padding:10px 18px;font-size:0.95rem;cursor:pointer;">聯絡技術支援</button> <span id="contact-note" style="margin-left:8px;font-size:0.9rem;color:var(--muted);"></span></p>
+
+    <footer>
+      <a href="./privacy">隱私權政策</a> ｜ 天天愛唸 · n239.xyz
+    </footer>
+  </main>
+  <script>
+    document.getElementById("contact-btn").addEventListener("click", function () {
+      var addr = ["hello", "n239.xyz"].join(String.fromCharCode(64));
+      var mail = "mail" + "to:" + addr;
+      document.getElementById("contact-note").textContent = "已開啟信箱（" + addr + "）";
+      window.location.href = mail;
+    });
+  </script>
+</body>
+</html>
